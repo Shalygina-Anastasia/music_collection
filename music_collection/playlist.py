@@ -139,3 +139,6 @@ class Playlist:
         :return: Строка для отладки
         """
         return f"Playlist('{self._name}')"
+
+if __name__ == '__main__':
+    pass

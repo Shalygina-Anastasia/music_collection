@@ -101,3 +101,6 @@ class Artist:
         :return: Строка для отладки
         """
         return f"Artist('{self._name}')"
+
+if __name__ == "__main__":
+    pass

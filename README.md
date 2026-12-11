@@ -1,4 +1,4 @@
-# Music Collection
+# music_collection
 
 Консольная утилита на Python для управления музыкальной коллекцией и плейлистами. Проект оформлен как устанавливаемый пакет и использует CLI (интерфейс командной строки) на базе библиотеки argparse.
 
@@ -11,12 +11,11 @@
 
 Для установки пакета выполните команду в корневой папке проекта:
 
-pip install .
+pip install -e .
 
 ## Usage
 
 Чтобы запустить программу и посмотреть доступные команды, используйте:
-
 music.py --help
 
 Основные команды программы:
@@ -33,15 +32,20 @@ music.py --help
 
 Удалить трек по названию и исполнителю: music.py remove --title <название> --artist <исполнитель> --data <путь к файлу> (Пример: music.py remove --title "По полюшку" --artist "Любовь Успенская" --data tests/data.json)
 
-Примечание для Windows: если команда music.py не запускается напрямую, используйте music или python -m bin.music.
+Примечание для Windows: если команда music.py не работает (например, пакет не установлен), используйте python -m bin.music.
 
 ## Tests
 
 Запуск тестового скрипта:
 
-Linux/Mac: ./tests/test_script.sh
+Linux/Mac:
+cd tests
+chmod +x test_script.sh
+./test_script.sh
 
-Windows: tests\test_script.bat
+Windows:
+cd tests
+.\test_script.bat
 
 ## Author
 

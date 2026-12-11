@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-
 """
 Модуль playlist.py: Класс Playlist, управление плейлистами
 """

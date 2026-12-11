@@ -1,8 +1,9 @@
+#!/usr/bin/env python3
+
 """
 Модуль __init__.py: инициализация пакета music_collection.
-Импортирует все классы и константы для удобного доступа
+Импортирует все классы для удобного доступа
 """
-from .constants import *
 
 from .track import Track
 from .artist import Artist

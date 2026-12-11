@@ -15,3 +15,6 @@ SECOND_IN_MINUTE = 60
 DEFAULT_PLAYLIST_NAME = 'Мой плейлист'
 
 MAX_NAME_LENGTH = 100
+
+if __name__ == '__main__':
+    pass

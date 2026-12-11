@@ -128,3 +128,6 @@ class Track:
         if not isinstance(other, Track):
             return False
         return self._title == other._title and self._artist == other._artist
+
+if __name__ == '__main__':
+    pass
